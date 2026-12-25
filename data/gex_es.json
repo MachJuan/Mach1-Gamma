@@ -7,8 +7,8 @@
   "spx_spot": 7431.11,
   "es_spot": 7493.5,
   "call_wall": 7512.39,
-  "gamma_flip": 7431.08,
+  "gamma_flip": 7422.16,
   "put_wall": 7137.39,
   "regime": "POSITIVE_GAMMA",
-  "updated_utc": "2026-12-24T19:20:30.456199+00:00"
+  "updated_utc": "2026-12-25T11:53:23.504007+00:00"
 }
