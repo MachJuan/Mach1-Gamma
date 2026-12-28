@@ -5,10 +5,10 @@
   "method": "Filtered + smoothed GEX",
   "max_dte": 45,
   "spx_spot": 7431.11,
-  "es_spot": 7493.5,
-  "call_wall": 7512.39,
-  "gamma_flip": 7422.16,
-  "put_wall": 7137.39,
+  "es_spot": 7455.25,
+  "call_wall": 7474.14,
+  "gamma_flip": 7424.04,
+  "put_wall": 7324.14,
   "regime": "POSITIVE_GAMMA",
-  "updated_utc": "2026-12-25T19:08:33.750291+00:00"
+  "updated_utc": "2026-12-28T13:49:46.393320+00:00"
 }
