@@ -4,11 +4,11 @@
   "source": "SPX options",
   "method": "Filtered + smoothed GEX",
   "max_dte": 45,
-  "spx_spot": 7431.11,
-  "es_spot": 7455.25,
-  "call_wall": 7474.14,
-  "gamma_flip": 7424.04,
-  "put_wall": 7324.14,
+  "spx_spot": 7418.97,
+  "es_spot": 7479.75,
+  "call_wall": 7480.78,
+  "gamma_flip": 7470.85,
+  "put_wall": 7465.78,
   "regime": "POSITIVE_GAMMA",
-  "updated_utc": "2026-12-28T13:49:46.393320+00:00"
+  "updated_utc": "2026-12-29T00:00:48.024990+00:00"
 }
